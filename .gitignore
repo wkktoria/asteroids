@@ -11,3 +11,5 @@ wheels/
 
 # Snapshot of game state
 game_state.jsonl
+
+game_events.jsonl 
